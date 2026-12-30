@@ -1,5 +1,12 @@
 
+
 pandas
 duckdb
 pandera[pandas]
 pyarrow
+matplotlib
+seaborn
+reportlab==4.4.4
+pillow==12.0.0
+streamlit==1.51.0
+
